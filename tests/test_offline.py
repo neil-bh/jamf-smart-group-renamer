@@ -10,8 +10,11 @@ Run from the directory holding jamf_smart_group_renamer.py:
     python3 test_offline.py
 """
 
+import os
 import sys
 import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import jamf_smart_group_renamer as jsgr
 
