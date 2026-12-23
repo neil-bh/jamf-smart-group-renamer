@@ -7,7 +7,7 @@
 <g transform="translate(80 70) scale(0.17578125)"><rect x="32" y="32" width="960" height="960" rx="220" fill="#101318"/><rect x="32" y="32" width="960" height="960" rx="220" fill="none" stroke="#2a313b" stroke-width="8"/>
 <rect x="170" y="360" width="260" height="300" rx="60" fill="none" stroke="#6aa8ff" stroke-width="56"/><rect x="594" y="360" width="260" height="300" rx="60" fill="none" stroke="#3fbf74" stroke-width="56"/>
 <path d="M455 510 H570" stroke="#e6edf3" stroke-width="56" stroke-linecap="round"/><path d="M520 450 L580 510 L520 570" stroke="#e6edf3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
-<text x="320" y="158" style="font-family:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue','Nimbus Sans',Arial,sans-serif;font-size:44px;font-weight:700" fill="#17202b">Smart Group Renamer</text>
+<text x="320" y="158" style="font-family:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue','Nimbus Sans',Arial,sans-serif;font-size:40px;font-weight:700" fill="#17202b">Smart Group Renamer</text>
 <text x="323" y="208" style="font-family:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue','Nimbus Sans',Arial,sans-serif;font-size:24px" fill="#5f6d7e">Rename a Jamf smart group, safely</text>
 <path class="flow" d="M830 136h50" stroke="#6366f1" stroke-width="4" stroke-dasharray="8 16" stroke-linecap="round"/>
 <path class="flow2" d="M830 152h50" stroke="#0891b2" stroke-width="4" stroke-dasharray="8 16" stroke-linecap="round"/>
