@@ -1,8 +1,21 @@
-# Jamf Smart Group Renamer
+<div align="center">
 
-Renames a Jamf Pro smart computer group and repairs everything that referenced it.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="Jamf Smart Group Renamer: two groups with an arrow from the old name to the new one, and a card listing the steps of a rename" width="880">
+</picture>
 
-Standard library Python. Nothing to install.
+**Renames a Jamf Pro smart computer group and repairs everything that referenced it. Standard library Python, nothing to install.**
+
+**[Get started](#usage)**
+
+[The problem](#the-problem) &nbsp;|&nbsp;
+[What it does](#what-it-does-instead) &nbsp;|&nbsp;
+[Requirements](#requirements) &nbsp;|&nbsp;
+[Limitations](#limitations) &nbsp;|&nbsp;
+[Contribute](#contributing-and-community)
+
+</div>
 
 ## The problem
 
@@ -100,13 +113,14 @@ finishes without further prompting, so a timeout cannot leave the work half done
 
 Both are excluded by `.gitignore`.
 
-## Contributing
+## Contributing and community
 
-Issues and pull requests welcome. Open issues track the current backlog.
-
-Run `python3 tests/test_offline.py` before opening a pull request. It needs no
-Jamf Pro instance and no credentials.
+Issues and pull requests are welcome; open issues track the current backlog. See [CONTRIBUTING.md](CONTRIBUTING.md), and run
+`python3 tests/test_offline.py` before opening a pull request (it needs no Jamf Pro instance and no credentials). Questions
+and ideas go to [Discussions](https://github.com/neil-bh/jamf-smart-group-renamer/discussions), bugs to [Issues](https://github.com/neil-bh/jamf-smart-group-renamer/issues/new/choose), and security problems to
+[SECURITY.md](SECURITY.md). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md); [SUPPORT.md](SUPPORT.md)
+says where to get help.
 
 ## Licence
 
-MIT
+[MIT](LICENSE).

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/neil-bh/jamf-smart-group-renamer/discussions
+    about: Ask for help, show how you use it or talk through an idea before opening an issue.
+  - name: Security problem
+    url: https://github.com/neil-bh/jamf-smart-group-renamer/security/advisories/new
+    about: Report privately; never in a public issue.
