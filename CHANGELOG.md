@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3 (unreleased)
+## 0.3
 
 - Criteria references are now matched only on criteria of type Computer Group.
   Matching on the value alone rewrote unrelated criteria, such as Computer Name
