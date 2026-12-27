@@ -29,7 +29,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
-VERSION = "0.3-dev"
+VERSION = "0.3"
 TOOL_NAME = "Jamf Smart Group Renamer"
 
 CRITERION_FIELDS = ("name", "priority", "and_or", "search_type", "value",
